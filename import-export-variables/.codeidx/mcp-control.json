@@ -1,0 +1,14 @@
+{
+  "schema_version": "codeidx.mcp/0.1",
+  "server": "codeidx-mcp-control",
+  "transport": "http",
+  "url": "http://127.0.0.1:43345/start",
+  "health_url": "http://127.0.0.1:43345/health",
+  "workspace_id": "ws_2f8fd289698f",
+  "pid": 254916,
+  "token": "7b66b3a8bcc2d46d8146791b22cccd9c4b8df64b7d4d3731",
+  "mcp_endpoint": "http://127.0.0.1:43785/mcp",
+  "started_at": "2026-12-02T10:48:04.330Z",
+  "updated_at": "2026-12-02T10:48:04.330Z",
+  "lease_expires_at": "2026-12-02T10:49:04.330Z"
+}
