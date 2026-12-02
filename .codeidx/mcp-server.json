@@ -1,0 +1,11 @@
+{
+  "schema_version": "codeidx.mcp/0.1",
+  "server": "codeidx-mcp",
+  "transport": "http",
+  "url": "http://127.0.0.1:43187/mcp",
+  "workspace_id": "ws_6f885e95a874",
+  "pid": 257000,
+  "started_at": "2026-12-02T10:55:51.733Z",
+  "updated_at": "2026-12-02T10:55:51.733Z",
+  "lease_expires_at": "2026-12-02T10:56:51.733Z"
+}
